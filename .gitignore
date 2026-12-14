@@ -1,0 +1,11 @@
+bin/
+obj/
+target/
+publish/
+.vs/
+.idea/
+*.exe
+*.dll
+*.lib
+*.bin
+*.obj
